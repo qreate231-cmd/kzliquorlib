@@ -1,0 +1,564 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KZ Liquor Store - Premium Liquor Destination in Monrovia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'luxury-gold': '#D4AF37',
+                        'accent-gold': '#FFD700',
+                        'dark-gray': '#1A1A1A'
+                    },
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="font-inter bg-white text-black">
+    
+    <!-- @COMPONENT: Navigation -->
+    <nav class="bg-black text-white py-4 px-4 sticky top-0 z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <!-- KZ Logo placeholder - using the uploaded logo concept -->
+                <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center">
+                    <span class="text-black font-bold text-lg">KZ</span>
+                </div>
+                <span class="font-semibold text-lg">KZ Liquor Store</span>
+            </div>
+            
+            <!-- Mobile menu button -->
+            <button class="md:hidden text-white" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+            
+            <!-- Desktop menu -->
+            <div class="hidden md:flex space-x-6">
+                <a href="#home" class="hover:text-luxury-gold transition-colors">Home</a>
+                <a href="#menu" class="hover:text-luxury-gold transition-colors">Menu</a>
+                <a href="#contact" class="hover:text-luxury-gold transition-colors">Contact</a>
+            </div>
+        </div>
+        
+        <!-- Mobile menu -->
+        <div id="mobileMenu" class="md:hidden hidden mt-4 border-t border-gray-700 pt-4">
+            <a href="#home" class="block py-2 hover:text-luxury-gold transition-colors">Home</a>
+            <a href="#menu" class="block py-2 hover:text-luxury-gold transition-colors">Menu</a>
+            <a href="#contact" class="block py-2 hover:text-luxury-gold transition-colors">Contact</a>
+        </div>
+    </nav>
+    <!-- @END_COMPONENT: Navigation -->
+
+    <!-- @COMPONENT: Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center">
+        <!-- Premium liquor background with bottles and elegant bar setting -->
+        <div class="absolute inset-0 bg-gradient-to-r from-black/70 to-black/50 z-10"></div>
+        <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://pixabay.com/get/g4e515a9451b1a2bf31724609a2befa970ae8b1be19ff0dd670146b5beab26be68b3c833c18ce4e663315eb9b228270a076960dab147c67a3cc58d240be68af07_1280.jpg')"></div>
+        
+        <div class="relative z-20 w-full max-w-7xl mx-auto px-4 text-center text-white">
+            <!-- KZ Liquor Imports Logo Center -->
+            <div class="mb-8">
+                <div class="w-32 h-32 mx-auto bg-white rounded-full flex items-center justify-center mb-4 shadow-2xl">
+                    <div class="text-center">
+                        <div class="text-black font-bold text-2xl">KZ</div>
+                        <div class="text-black text-xs font-medium -mt-1">LIQUOR IMPORTS</div>
+                    </div>
+                </div>
+            </div>
+            
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                Your Premium Liquor<br>
+                <span class="text-luxury-gold">Destination in Monrovia</span>
+            </h1>
+            
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto opacity-90">
+                Experience the finest selection of premium spirits, wines, and beverages with fast ordering and delivery throughout Monrovia.
+            </p>
+            
+            <!-- Quick Action Buttons -->
+            <div class="flex flex-col md:flex-row justify-center gap-4 mb-12">
+                <a href="tel:0881444450" class="bg-luxury-gold hover:bg-accent-gold text-black font-semibold py-4 px-8 rounded-lg transition-all transform hover:scale-105 shadow-lg">
+                    <i class="fas fa-phone mr-2"></i>Call Now
+                </a>
+                <a href="https://wa.me/231775592316" class="bg-green-600 hover:bg-green-700 text-white font-semibold py-4 px-8 rounded-lg transition-all transform hover:scale-105 shadow-lg">
+                    <i class="fab fa-whatsapp mr-2"></i>Order via WhatsApp
+                </a>
+                <a href="#menu" class="bg-white hover:bg-gray-100 text-black font-semibold py-4 px-8 rounded-lg transition-all transform hover:scale-105 shadow-lg">
+                    <i class="fas fa-list mr-2"></i>View Menu
+                </a>
+            </div>
+            
+            <!-- Social Media Icons -->
+            <div class="flex justify-center space-x-6">
+                <a href="https://instagram.com/kzliquorstore" class="text-white hover:text-luxury-gold transition-colors text-2xl">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://facebook.com/KZ-Liquor-Store" class="text-white hover:text-luxury-gold transition-colors text-2xl">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://wa.me/231775592316" class="text-white hover:text-luxury-gold transition-colors text-2xl">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Hero Section -->
+
+    <!-- @COMPONENT: Introduction Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8">Why Choose KZ Liquor Store?</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <div class="w-16 h-16 bg-luxury-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-star text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Premium Selection</h3>
+                    <p class="text-gray-600">Curated collection of the finest spirits, wines, and beverages from around the world.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <div class="w-16 h-16 bg-luxury-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shipping-fast text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Fast Ordering</h3>
+                    <p class="text-gray-600">Quick and easy ordering through WhatsApp with instant confirmation and tracking.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <div class="w-16 h-16 bg-luxury-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-map-marker-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Monrovia Delivery</h3>
+                    <p class="text-gray-600">Reliable delivery service throughout Monrovia or convenient pickup at our Russell Avenue location.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Introduction Section -->
+
+    <!-- @COMPONENT: Menu Section -->
+    <section id="menu" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-4">Our Premium Menu</h2>
+                <p class="text-xl text-gray-600">Explore our extensive collection of premium spirits and beverages</p>
+            </div>
+            
+            <!-- Menu Categories -->
+            <div class="mb-8">
+                <div class="flex flex-wrap justify-center gap-4">
+                    <!-- @STATE: activeCategory:string = 'tequila' -->
+                    <button onclick="showCategory('tequila')" class="category-btn bg-luxury-gold text-black px-6 py-3 rounded-lg font-semibold">Tequila</button>
+                    <button onclick="showCategory('vodka')" class="category-btn bg-gray-200 text-black px-6 py-3 rounded-lg font-semibold">Vodka</button>
+                    <button onclick="showCategory('shots')" class="category-btn bg-gray-200 text-black px-6 py-3 rounded-lg font-semibold">Shots</button>
+                    <button onclick="showCategory('rum')" class="category-btn bg-gray-200 text-black px-6 py-3 rounded-lg font-semibold">Rum</button>
+                    <button onclick="showCategory('whiskey')" class="category-btn bg-gray-200 text-black px-6 py-3 rounded-lg font-semibold">Whiskey</button>
+                    <button onclick="showCategory('gin')" class="category-btn bg-gray-200 text-black px-6 py-3 rounded-lg font-semibold">Gin</button>
+                    <button onclick="showCategory('cognac')" class="category-btn bg-gray-200 text-black px-6 py-3 rounded-lg font-semibold">Cognac</button>
+                    <button onclick="showCategory('champagne')" class="category-btn bg-gray-200 text-black px-6 py-3 rounded-lg font-semibold">Champagne</button>
+                    <button onclick="showCategory('wine')" class="category-btn bg-gray-200 text-black px-6 py-3 rounded-lg font-semibold">Wine</button>
+                    <button onclick="showCategory('beer')" class="category-btn bg-gray-200 text-black px-6 py-3 rounded-lg font-semibold">Beer</button>
+                    <button onclick="showCategory('other')" class="category-btn bg-gray-200 text-black px-6 py-3 rounded-lg font-semibold">Other</button>
+                </div>
+            </div>
+            
+            <!-- Tequila Category -->
+            <div id="tequila" class="menu-category">
+                <h3 class="text-2xl font-bold mb-6 text-center">Tequila</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">1800 1L</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$65.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%201800%201L%20-%20$65.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">Casamigos 1.75L</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$200.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Casamigos%201.75L%20-%20$200.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">Jos Cuervo</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$40.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Jos%20Cuervo%20-%20$40.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">Olmeca</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$40.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Olmeca%20-%20$40.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">Patron</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$105.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Patron%20-%20$105.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">Patron 1.75L</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$200.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Patron%201.75L%20-%20$200.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Vodka Category -->
+            <div id="vodka" class="menu-category hidden">
+                <h3 class="text-2xl font-bold mb-6 text-center">Vodka</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">Absolute Vodka</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$35.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Absolute%20Vodka%20-%20$35.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">Breezer</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$2.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Breezer%20-%20$2.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">Ciroc</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$40.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Ciroc%20-%20$40.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">Grey Goose</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$80.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Grey%20Goose%20-%20$80.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">Hams</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$25.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Hams%20-%20$25.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">New Amsterdam</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$30.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20New%20Amsterdam%20-%20$30.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">Skyy Vodka</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$30.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Skyy%20Vodka%20-%20$30.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">Smirnoff 750ml</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$35.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Smirnoff%20750ml%20-%20$35.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Shots Category -->
+            <div id="shots" class="menu-category hidden">
+                <h3 class="text-2xl font-bold mb-6 text-center">Shots</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <!-- @MAP: shots.map(shot => ( -->
+                    <div class="bg-gray-50 p-4 rounded-lg shadow-md">
+                        <h4 class="font-semibold mb-2">1800 Shot</h4>
+                        <p class="text-luxury-gold font-bold mb-3">$8.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%201800%20Shot%20-%20$8.00" class="bg-green-600 hover:bg-green-700 text-white px-3 py-1 rounded text-sm inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-1"></i>Order
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg shadow-md">
+                        <h4 class="font-semibold mb-2">Absolute Vodka Shot</h4>
+                        <p class="text-luxury-gold font-bold mb-3">$3.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Absolute%20Vodka%20Shot%20-%20$3.00" class="bg-green-600 hover:bg-green-700 text-white px-3 py-1 rounded text-sm inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-1"></i>Order
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg shadow-md">
+                        <h4 class="font-semibold mb-2">Bacardi Shot</h4>
+                        <p class="text-luxury-gold font-bold mb-3">$3.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Bacardi%20Shot%20-%20$3.00" class="bg-green-600 hover:bg-green-700 text-white px-3 py-1 rounded text-sm inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-1"></i>Order
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg shadow-md">
+                        <h4 class="font-semibold mb-2">Hennessy Shot</h4>
+                        <p class="text-luxury-gold font-bold mb-3">$7.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Hennessy%20Shot%20-%20$7.00" class="bg-green-600 hover:bg-green-700 text-white px-3 py-1 rounded text-sm inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-1"></i>Order
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg shadow-md">
+                        <h4 class="font-semibold mb-2">Patron Shot</h4>
+                        <p class="text-luxury-gold font-bold mb-3">$10.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Patron%20Shot%20-%20$10.00" class="bg-green-600 hover:bg-green-700 text-white px-3 py-1 rounded text-sm inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-1"></i>Order
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg shadow-md">
+                        <h4 class="font-semibold mb-2">Casamigo Shot</h4>
+                        <p class="text-luxury-gold font-bold mb-3">$12.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Casamigo%20Shot%20-%20$12.00" class="bg-green-600 hover:bg-green-700 text-white px-3 py-1 rounded text-sm inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-1"></i>Order
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg shadow-md">
+                        <h4 class="font-semibold mb-2">Remy Martin Shot</h4>
+                        <p class="text-luxury-gold font-bold mb-3">$10.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Remy%20Martin%20Shot%20-%20$10.00" class="bg-green-600 hover:bg-green-700 text-white px-3 py-1 rounded text-sm inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-1"></i>Order
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg shadow-md">
+                        <h4 class="font-semibold mb-2">Jack Daniel Shot</h4>
+                        <p class="text-luxury-gold font-bold mb-3">$5.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Jack%20Daniel%20Shot%20-%20$5.00" class="bg-green-600 hover:bg-green-700 text-white px-3 py-1 rounded text-sm inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-1"></i>Order
+                        </a>
+                    </div>
+                    <!-- @END_MAP )) -->
+                </div>
+            </div>
+            
+            <!-- Additional menu categories would follow the same pattern -->
+            <!-- For brevity, I'll include the key categories requested -->
+            
+            <!-- Beer Category -->
+            <div id="beer" class="menu-category hidden">
+                <h3 class="text-2xl font-bold mb-6 text-center">Beer</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">Heineken</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$2.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Heineken%20-%20$2.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">Large Beer</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$4.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Large%20Beer%20-%20$4.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">Guinness Stout</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">Variable</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Guinness%20Stout" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Wholesale Category -->
+            <div id="other" class="menu-category hidden">
+                <h3 class="text-2xl font-bold mb-6 text-center">Wholesale & Other Items</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">Crate of Stout</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$35.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Crate%20of%20Stout%20-%20$35.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">Sack of Water</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$17.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Sack%20of%20Water%20-%20$17.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h4 class="font-semibold text-lg mb-2">Kala and Fish or Chicken</h4>
+                        <p class="text-luxury-gold font-bold text-xl mb-4">$5.00</p>
+                        <a href="https://wa.me/231775592316?text=I%20would%20like%20to%20order%20Kala%20and%20Fish%20or%20Chicken%20-%20$5.00" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg inline-block transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>Order on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Menu Section -->
+
+    <!-- @COMPONENT: Contact & Location Section -->
+    <section id="contact" class="py-16 bg-black text-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-4">Visit Our Store</h2>
+                <p class="text-xl text-gray-300">12th Street Sinkor, Russell Avenue, Monrovia, Liberia</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Store Information -->
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-4 text-luxury-gold">Store Hours</h3>
+                        <!-- @STATE: storeHours:object = { ... } -->
+                        <div class="space-y-2 text-gray-300" data-mock="true">
+                            <p>Monday - Thursday: 10:00 AM - 10:00 PM</p>
+                            <p>Friday - Saturday: 10:00 AM - 11:00 PM</p>
+                            <p>Sunday: 12:00 PM - 9:00 PM</p>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-4 text-luxury-gold">Contact Information</h3>
+                        <div class="space-y-4">
+                            <a href="tel:0881444450" class="flex items-center space-x-3 text-gray-300 hover:text-luxury-gold transition-colors">
+                                <i class="fas fa-phone text-xl"></i>
+                                <span class="text-lg">0881444450</span>
+                            </a>
+                            <a href="https://wa.me/231775592316" class="flex items-center space-x-3 text-gray-300 hover:text-luxury-gold transition-colors">
+                                <i class="fab fa-whatsapp text-xl"></i>
+                                <span class="text-lg">0775592316</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-4 text-luxury-gold">Follow Us</h3>
+                        <div class="flex space-x-6">
+                            <a href="https://instagram.com/kzliquorstore" class="text-gray-300 hover:text-luxury-gold transition-colors text-2xl">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://facebook.com/KZ-Liquor-Store" class="text-gray-300 hover:text-luxury-gold transition-colors text-2xl">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="https://wa.me/231775592316" class="text-gray-300 hover:text-luxury-gold transition-colors text-2xl">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-luxury-gold text-black p-6 rounded-lg">
+                        <h3 class="text-xl font-bold mb-2">Order now, pick up later, or get delivery in Monrovia!</h3>
+                        <p>Experience premium service with fast ordering and reliable delivery throughout the city.</p>
+                    </div>
+                </div>
+                
+                <!-- Google Map -->
+                <div>
+                    <h3 class="text-2xl font-semibold mb-4 text-luxury-gold">Find Us</h3>
+                    <div class="bg-gray-300 h-96 rounded-lg flex items-center justify-center">
+                        <!-- @FUNCTIONALITY: Google Maps embed for 12th Street Sinkor, Russell Avenue, Monrovia, Liberia -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15768.234567890123!2d-10.801!3d6.30!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMTgnMDAuMCJOIDEwwrA0OCcwMy42Ilc!5e0!3m2!1sen!2s!4v1234567890123!5m2!1sen!2s" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0; border-radius: 0.5rem;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            data-mock="true"
+                            data-implementation="Replace with actual Google Maps embed for 12th Street Sinkor, Russell Avenue, Monrovia, Liberia">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Contact & Location Section -->
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="bg-dark-gray text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="mb-6">
+                <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-4">
+                    <div class="text-center">
+                        <div class="text-black font-bold text-lg">KZ</div>
+                        <div class="text-black text-xs font-medium -mt-1">LIQUOR IMPORTS</div>
+                    </div>
+                </div>
+                <h3 class="text-xl font-semibold">KZ Liquor Store</h3>
+                <p class="text-gray-400">Your Premium Liquor Destination in Monrovia</p>
+            </div>
+            
+            <div class="border-t border-gray-600 pt-6">
+                <p class="text-gray-400">&copy; 2024 KZ Liquor Store. All rights reserved.</p>
+                <p class="text-gray-400 text-sm mt-2">12th Street Sinkor, Russell Avenue, Monrovia, Liberia</p>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <script>
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+        
+        // Menu category switching
+        function showCategory(category) {
+            // Hide all categories
+            const categories = document.querySelectorAll('.menu-category');
+            categories.forEach(cat => cat.classList.add('hidden'));
+            
+            // Show selected category
+            document.getElementById(category).classList.remove('hidden');
+            
+            // Update button styles
+            const buttons = document.querySelectorAll('.category-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-luxury-gold');
+                btn.classList.add('bg-gray-200');
+            });
+            
+            // Highlight active button
+            event.target.classList.remove('bg-gray-200');
+            event.target.classList.add('bg-luxury-gold');
+        }
+        
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    
+                    // Close mobile menu if open
+                    const menu = document.getElementById('mobileMenu');
+                    menu.classList.add('hidden');
+                }
+            });
+        });
+        
+        // TODO: Implement business logic for inventory management, order tracking, and payment processing
+        // TODO: Add state management for cart functionality
+        // TODO: Implement API calls for real-time pricing and availability
+    </script>
+</body>
+</html>

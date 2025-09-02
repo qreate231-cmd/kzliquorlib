@@ -1,0 +1,346 @@
+Create a sleek, mobile-first website for KZ Liquor Store, located at 12th Street Sinkor, Russell Avenue, Monrovia, Liberia. Use the KZ Liquor Imports logo at the top center.
+
+Color Scheme: black, white, and gold with premium, high-resolution liquor bottle images.
+Font Style: clean, modern, easy to read.
+
+Homepage
+Hero section tagline: “Your Premium Liquor Destination in Monrovia.”
+
+Below the hero, add quick action buttons: Call Now (0881444450), Order via WhatsApp (0775592316), View Menu.
+
+Display social media icons linking to:
+
+Instagram: @kzliquorstore
+
+Facebook: “KZ Liquor Store”
+
+WhatsApp direct chat: https://wa.me/231775592316
+
+Add a short intro paragraph highlighting premium selection, fast ordering, and delivery within Monrovia.
+
+Menu Page
+Create a menu page with the following structure and prices exactly as shown:
+
+Tequila
+
+1800 1L – $65.00
+
+Casamigos 1.75L – $200.00
+
+Jos Cuervo – $40.00
+
+Olmeca – $40.00
+
+Patron – $105.00
+
+Patron 1.75L – $200.00
+
+Vodka
+
+Absolute Vodka – $35.00
+
+Breezer – $2.00
+
+Ciroc – $40.00
+
+Grey Goose – $80.00
+
+Hams – $25.00
+
+New Amsterdam – $30.00
+
+Skyy Vodka – $30.00
+
+Smirnoff 750ml – $35.00
+
+Shots
+
+1800 Shot – $8.00
+
+Absolute Vodka Shot – $3.00
+
+Bacardi Shot – $3.00
+
+Bacardi Superior Shot – $3.00
+
+Campari Shot – $4.00
+
+Cane Juice Shot – $1.00
+
+Captain Morgan Shot – $4.00
+
+Casamigo Shot – $12.00
+
+Ciroc Shot – $5.00
+
+Courvoisier Shot – $8.00
+
+Dewar’s Shot – $4.00
+
+Double Black – $9.00
+
+Fireball Shot – $4.00
+
+Gordon Shot – $3.00
+
+Hams Vodka Shot – $2.00
+
+Hennessy Shot – $7.00
+
+Jack Daniel Shot – $5.00
+
+Jack Honey Shot – $5.00
+
+Jameson Shot – $5.00
+
+Jelly Shot – $2.00
+
+Jim Beam Shot – $4.00
+
+Patron Shot – $10.00
+
+Red & Black Label Shot – $6.00
+
+Remy Martin Shot – $10.00
+
+Sky Vodka Shot – $3.00
+
+St John Rum Shot – $2.00
+
+Rum
+
+Baileys – $35.00
+
+Bacardi Gold – $35.00
+
+Bacardi Superior – $35.00
+
+Campari – $50.00
+
+Captain Morgan – $45.00
+
+Captain Morgan Dark Rum – $50.00
+
+Fireball 750ml – $40.00
+
+Fruit Punch – $2.50
+
+Hennessy 1.75L – $160.00
+
+Jack Daniel’s Honey – $50.00
+
+Malibu – $35.00
+
+Whiskey
+
+Black Label – $75.00
+
+Dewar’s – $50.00
+
+Double Black – $85.00 / $110.00
+
+Fireball 750ml – $40.00
+
+Jack Daniel’s – $45.00
+
+Jameson – $50.00
+
+Jim Beam – $40.00
+
+Red Label – $55.00
+
+Gin
+
+Best Gin – $2.50
+
+Gordon’s – $35.00
+
+Cognac
+
+Hennessy 750ml – $75.00
+
+Remy Martin V.S.O.P – $110.00
+
+Champagne
+
+JP. Chenet Pinot Noir – $30.00
+
+JP. Chenet XO – $30.00
+
+Korbel Brut – $40.00
+
+Tott’s – $35.00
+
+Verdi Spumante – $30.00
+
+Wine
+
+Aromo Cabinet – $10.00
+
+Barefoot Moscato – $15.00
+
+Barefoot Pinto Grigio – $15.00
+
+Dornfelder – $20.00
+
+Frontera Merlot – $10.00
+
+Frontier Cabernet – $10.00
+
+JP Chenet Ice – $25.00
+
+JP. Chenet Rose – $25.00
+
+Sparkling Cider – $15.00
+
+Santa Marina Pinto Grigio – $15.00
+
+Simone Cabernet – $15.00
+
+Simonetti Pinto – $15.00
+
+Stella Rosa Sweet – $15.00
+
+Sutter Home Moscato – $15.00
+
+Sutter Home Pink Moscato – $15.00
+
+Sutter Home Pinto Grigio – $15.00
+
+Taylor Port 1.5L – $30.00
+
+Taylor Port 750ml – $15.00
+
+Three Thieve Pinto Grigio – $15.00
+
+Verdi Spumante – $20.00
+
+Red Sweet Wine
+
+Four Special – $10.00
+
+Four Special Red – $10.00
+
+Red Dry Wine
+
+Frontera – $10.00
+
+Cocktail Mix
+
+Mango Mix – $10.00
+
+Margarita Mix – $10.00
+
+Pina Colada Mix – $10.00
+
+Pineapple Juice – $5.00
+
+Strawberry Mix – $10.00
+
+Juice
+
+Aloe Juice – $2.50
+
+Pure Heaven – $2.50
+
+Xtra Juice – $1.30
+
+Soda
+
+Coke – $1.00
+
+Sprite – $1.50
+
+Tonic Water – $1.30
+
+Vimto – $1.30
+
+Beer
+
+Faxe 10% – $2.50
+
+Heineken – $2.00
+
+Large Beer – $4.00
+
+Malta – $1.30
+
+Medium Beer – $2.00
+
+Origin – $2.00
+
+Savanna – $2.00
+
+Small Beer – $1.50
+
+Stout – $2.00
+
+Tsingtao – $2.50
+
+Vody – $1.75
+
+Guinness Stout – Variable
+
+Energy Drink
+
+Buffalo – $1.30
+
+Jekonmo – $1.30
+
+Redbull – $1.55
+
+Rox – $1.30
+
+Herbal Drink
+
+Atadwee – $1.30
+
+Catuaba – $3.30
+
+Jing – $5.00
+
+Food
+
+Kala and Fish or Chicken – $5.00
+
+Soup – $5.00
+
+Water
+
+Water – $0.50
+
+Wholesale
+
+Crate of Stout – $35.00
+
+L/Beer Crate – $22.00
+
+M/Beer Crate – $30.00
+
+Malta Crate – $21.00
+
+S/Beer Crate – $25.00
+
+Sack of Water – $17.00
+
+For each menu item, add an “Order on WhatsApp” button that links to WhatsApp with a pre-filled message:
+Example:
+https://wa.me/231775592316?text=I%20would%20like%20to%20order%20[Item%20Name]
+
+Contact & Location Section
+Google Map embed: 12th Street Sinkor, Russell Avenue, Monrovia, Liberia
+
+Store Hours (editable)
+
+Call button: 0881444450
+
+WhatsApp ordering button: 0775592316
+
+Social media links (Instagram, Facebook, WhatsApp)
+
+Call-to-action text: “Order now, pick up later, or get delivery in Monrovia!”
+
+Image Styling
+Use high-quality product shots and lifestyle images: liquor bottles, champagne flutes, cocktails, beer glasses, and premium bar settings.
+Backgrounds should be clean white or blurred bar scenes to make the products stand out.
+Maintain a luxury liquor store vibe throughout the site.
