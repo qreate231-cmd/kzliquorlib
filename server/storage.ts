@@ -127,21 +127,41 @@ export class MemStorage implements IStorage {
       { name: "Taylor Port 750ml", category: "wine", price: "$15.00", imageUrl: "@assets/drinks/TAYLOR PORT 750ml.jpg" },
       { name: "Three Thieve Pinto Grigio", category: "wine", price: "$15.00", imageUrl: "@assets/drinks/THREE THIEVE PINTO GRIGIO.jpg" },
       { name: "Verdi Spumante", category: "wine", price: "$20.00", imageUrl: "@assets/drinks/VERDI SPUMANTE.jpg" },
-      
+      { name: "Carlo Rossi", category: "wine", price: "$25.00", imageUrl: "@assets/drinks/CARLO ROSSI.jpeg" },
+      { name: "Castillo Del Poggio Moscato", category: "wine", price: "$15.00", imageUrl: "@assets/drinks/CASTILLO DEL POGGIO MOSCATO.jpeg" },
+      { name: "Cupcake Moscato", category: "wine", price: "$15.00", imageUrl: "@assets/drinks/CUPCAKE MOSCATO.jpeg" },
+      { name: "Gancia Asti", category: "champagne", price: "$30.00", imageUrl: "@assets/drinks/GANCIA ASTI.jpeg" },
+      { name: "Jacob’s Creek", category: "wine", price: "$20.00", imageUrl: "@assets/drinks/JACOBS CREEK.jpeg" },
+      { name: "La Marca Prosecco", category: "champagne", price: "$35.00", imageUrl: "@assets/drinks/LA MARCA PROSECCO.jpeg" },
+      { name: "Martini Asti", category: "champagne", price: "$30.00", imageUrl: "@assets/drinks/MARTINI ASTI.jpeg" },
+      { name: "Moët & Chandon", category: "champagne", price: "$95.00", imageUrl: "@assets/drinks/MOET.jpeg" },
+      { name: "Prosecco Cuvée", category: "champagne", price: "$35.00", imageUrl: "@assets/drinks/PROSECCO CUVEE.jpeg" },
+
+
+
+
+
+
+
+
+
       // Beer
-      { name: "Faxe 10%", category: "beer", price: "$2.50", imageUrl: "@assets/drinks/FAXE 10%.jpeg" },
-      { name: "Heineken", category: "beer", price: "$2.00", imageUrl: "@assets/drinks/HEINEKEN.jpeg" },
-      { name: "Large Beer", category: "beer", price: "$4.00", imageUrl: "@assets/drinks/LARGE BEER.jpeg" },
-      { name: "Malta", category: "beer", price: "$1.30", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
-      { name: "Medium Beer", category: "beer", price: "$2.00", imageUrl: "@assets/drinks/MEDIUM BEER.jpeg" },
-      { name: "Origin", category: "beer", price: "$2.00", imageUrl: "@assets/drinks/ORIGIN.jpeg" },
-      { name: "Savanna", category: "beer", price: "$2.00", imageUrl: "@assets/drinks/SAVANNA.jpeg" },
-      { name: "Small Beer", category: "beer", price: "$1.50", imageUrl: "@assets/drinks/SMALL BEER.jpeg" },
-      { name: "Stout", category: "beer", price: "$2.00", imageUrl: "@assets/drinks/Stout.jpeg" },
-      { name: "Tsingtao", category: "beer", price: "$2.50", imageUrl: "@assets/drinks/Tsingtao.jpeg" },
-      { name: "Vody", category: "beer", price: "$1.75", imageUrl: "@assets/drinks/VODY.jpeg" },
-      { name: "Guinness Stout", category: "beer", price: "Variable", imageUrl: "@assets/drinks/Guinness stout.jpeg" },
-      
+      { name: "Faxe 10%", category: "beer", price: "$550 LD", imageUrl: "@assets/drinks/FAXE 10%.jpeg" },
+      { name: "Heineken", category: "beer", price: "$350 LD", imageUrl: "@assets/drinks/HEINEKEN.jpeg" },
+      { name: "Large Beer", category: "beer", price: "$500 LD", imageUrl: "@assets/drinks/LARGE BEER.jpeg" },
+      { name: "Malta", category: "beer", price: "$250 LD", imageUrl: "https://images.unsplash.com/photo-1618885472179-5e474019f2a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
+      { name: "Medium Beer", category: "beer", price: "$350 LD", imageUrl: "@assets/drinks/MEDIUM BEER.jpeg" },
+      { name: "Origin", category: "beer", price: "$350 LD", imageUrl: "@assets/drinks/ORIGIN.jpeg" },
+      { name: "Savanna", category: "beer", price: "$400 LD", imageUrl: "@assets/drinks/SAVANNA.jpeg" },
+      { name: "Small Beer", category: "beer", price: "$250 LD", imageUrl: "@assets/drinks/SMALL BEER.jpeg" },
+      { name: "Stout", category: "beer", price: "$250 LD", imageUrl: "@assets/drinks/Stout.jpeg" },
+      { name: "Tsingtao", category: "beer", price: "$400 LD", imageUrl: "@assets/drinks/Tsingtao.jpeg" },
+      { name: "Vody", category: "beer", price: "$350 LD", imageUrl: "@assets/drinks/VODY.jpeg" },
+      { name: "Guinness Stout", category: "beer", price: "350 LD", imageUrl: "@assets/drinks/Guinness stout.jpeg" },
+      { name: "Yanjing Beer", category: "beer", price: "300 LD", imageUrl: "@assets/drinks/YANJING.jpeg" },
+      { name: "Heineken Can", category: "beer", price: "500 LD", imageUrl: "@assets/drinks/HEINEKEN CAN.jpeg" },
+
+
       // Other categories
       { name: "Crate of Stout", category: "wholesale", price: "$35.00", imageUrl: "@assets/drinks/ALL WHOLESALE.jpeg" },
       { name: "L/Beer Crate", category: "wholesale", price: "$22.00", imageUrl: "@assets/drinks/ALL WHOLESALE.jpeg" },
@@ -149,9 +169,15 @@ export class MemStorage implements IStorage {
       { name: "Malta Crate", category: "wholesale", price: "$21.00", imageUrl: "@assets/drinks/ALL WHOLESALE.jpeg" },
       { name: "S/Beer Crate", category: "wholesale", price: "$25.00", imageUrl: "@assets/drinks/ALL WHOLESALE.jpeg" },
       { name: "Sack of Water", category: "wholesale", price: "$17.00", imageUrl: "@assets/drinks/ALL WHOLESALE.jpeg" },
-      { name: "Water", category: "beverages", price: "$0.50", imageUrl: "@assets/drinks/Water.jpeg" },
+      { name: "Water", category: "beverages", price: "$100 LD", imageUrl: "@assets/drinks/Water.jpeg" },
       { name: "Coke", category: "beverages", price: "$1.00", imageUrl: "@assets/drinks/COKE.jpg" },
       { name: "Sprite", category: "beverages", price: "$1.50", imageUrl: "@assets/drinks/SPRITE.jpg" },
+      { name: "Margarita Mix", category: "beverages", price: "$10.00", imageUrl: "@assets/drinks/MARGARITA MIX.jpeg" },
+      { name: "Mango Mix", category: "beverages", price: "$10.00", imageUrl: "@assets/drinks/MANGO MIX.jpeg" },
+      { name: "Mr & Mrs T Margarita Mix", category: "beverages", price: "$10.00", imageUrl: "@assets/drinks/MR & MRS T MIX.jpeg" },
+      
+
+ 
       { name: "Kala and Fish or Chicken", category: "food", price: "$5.00", imageUrl: "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       { name: "Soup", category: "food", price: "$5.00", imageUrl: "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" },
       
